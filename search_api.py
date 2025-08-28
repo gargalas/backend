@@ -1826,7 +1826,7 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", type=int, default=int(os.getenv("PORT", 5000)))
-    parser.add_argument("--host", type=str, default=os.getenv("HOST", "127.0.0.1"))
+    parser.add_argument("--host", type=str, default=os.getenv("HOST", "0.0.0.0"))
     args = parser.parse_args()
 
     print(f"[BOOT] Using index: {PINECONE_INDEX} on {args.host}:{args.port}")
