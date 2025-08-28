@@ -1,0 +1,24 @@
+
+# Core
+requests==2.32.3
+xmltodict==0.13.0
+python-dotenv==1.0.1
+
+# API servers/UI
+flask==3.0.3
+streamlit==1.36.0
+
+# Vector DB
+pinecone==5.0.1
+
+# OpenAI (embeddings fallback or primary)
+openai==1.40.6
+
+# Google Gemini SDK
+google-generativeai==0.7.2
+
+# Firestore + auth (pins avoid resolver hell)
+google-cloud-firestore==2.16.0
+google-auth==2.33.0
+google-api-core==2.19.1
+grpcio==1.64.1
